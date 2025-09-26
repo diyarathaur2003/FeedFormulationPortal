@@ -1,0 +1,201 @@
+/* ViewSpeciesPage.css */
+
+/* Highlight rows created by admins */
+.p-datatable .p-datatable-tbody > tr.admin-row {
+  background-color: #d1fae5; /* Tailwind's green-100 */
+}
+
+.p-datatable .p-datatable-tbody > tr.admin-row:hover {
+  background-color: #a7f3d0; /* Tailwind's green-200 for hover effect */
+}
+
+/* Style for Created By column */
+.created-by {
+  font-weight: 600;
+  color: #10b981; /* Tailwind's green-500 */
+}
+
+/* Existing styles remain unchanged */
+.p-datatable {
+  border: 1px solid #d1d5db; /* Tailwind's gray-300 */
+  border-radius: 8px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.p-datatable .p-datatable-thead > tr > th {
+  background-color: #f3f4f6; /* Tailwind's gray-100 */
+  font-weight: 600;
+  color: #374151; /* Tailwind's gray-700 */
+  padding: 12px;
+  text-align: center;
+}
+
+.p-datatable .p-datatable-tbody > tr {
+  transition: background-color 0.2s;
+}
+
+.p-datatable .p-datatable-tbody > tr:hover {
+  background-color: #f9fafb; /* Tailwind's gray-50 */
+}
+
+.p-datatable .p-datatable-tbody > tr:nth-child(even) {
+  background-color: #f3f4f6; /* light zebra stripe */
+}
+
+.p-datatable .p-datatable-tbody > tr > td {
+  padding: 10px;
+  text-align: center;
+  color: #1f2937; /* Tailwind's gray-800 */
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.p-datatable .p-datatable-tbody > tr > td:first-child {
+  text-align: left;
+}
+
+.p-datatable .p-column-header-content {
+  justify-content: center;
+}
+
+.p-datatable .p-column-title {
+  font-size: 0.95rem;
+}
+
+.p-datatable .p-selection-column {
+  text-align: center;
+  width: 3rem;
+}
+
+.upvote-button {
+  transition: all 0.2s ease;
+  border-radius: 6px;
+}
+
+.upvote-button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.upvote-button:active {
+  transform: scale(0.95);
+}
+
+.upvote-count {
+  font-weight: 600;
+  color: #059669;
+  min-width: 20px;
+  text-align: center;
+}
+
+.review-button {
+  transition: all 0.2s ease;
+  border-radius: 6px;
+}
+
+.review-button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.review-button:active {
+  transform: scale(0.95);
+}
+
+.review-count {
+  font-weight: 600;
+  color: #2563eb;
+  min-width: 20px;
+  text-align: center;
+}
+
+.p-datatable .p-datatable-tbody > tr > td:last-child {
+  text-align: center !important;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.sortable-header {
+  transition: all 0.2s ease;
+  user-select: none;
+}
+
+.sortable-header:hover {
+  background-color: #e5e7eb;
+  border-radius: 4px;
+  padding: 2px 4px;
+}
+
+.sortable-header .pi {
+  font-size: 0.875rem;
+  margin-left: 4px;
+  transition: color 0.2s ease;
+}
+
+.sortable-header:hover .pi {
+  color: #2563eb;
+}
+
+.sortable-header .pi-sort-up {
+  color: #059669;
+}
+
+.sortable-header .pi-sort-down {
+  color: #dc2626;
+}
+
+.review-modal-content {
+  max-height: 60vh;
+  overflow-y: auto;
+}
+
+.reviews-list {
+  max-height: 300px;
+  overflow-y: auto;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 1rem;
+  background-color: #f9fafb;
+}
+
+.review-item {
+  background-color: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.review-item:last-child {
+  margin-bottom: 0;
+}
+
+.review-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.review-author {
+  font-weight: 600;
+  color: #374151;
+}
+
+.review-date {
+  color: #6b7280;
+  font-size: 0.75rem;
+}
+
+.review-text {
+  margin: 0;
+  line-height: 1.5;
+  color: #1f2937;
+}
+
+.text-muted {
+  color: #6b7280;
+  font-style: italic;
+}

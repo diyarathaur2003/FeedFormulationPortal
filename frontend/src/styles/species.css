@@ -1,0 +1,99 @@
+:root{
+  --spx-bg:#fff;
+  --spx-soft:rgba(0,0,0,.05);
+  --spx-border:rgba(0,0,0,.08);
+  --spx-text:#1f2937;      /* gray-800 */
+  --spx-subtle:#6b7280;    /* gray-500 */
+  --spx-primary:#3b82f6;   /* fallback if theme var not set */
+}
+
+.species-page{ --radius:14px; }
+
+.species-panel{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:1rem;
+}
+
+.p-datatable .p-datatable-tbody>tr:hover{
+  background:rgba(59,130,246,.06);
+  transition:background .2s ease;
+}
+.p-datatable .p-datatable-tbody>tr.is-active-row{
+  background:rgba(59,130,246,.12);
+}
+
+.species-card{ border-radius:var(--radius); overflow:hidden; }
+
+
+.species-hero{
+  position: relative;
+  height: clamp(180px, 28vw, 360px);
+  border-radius: 12px;
+  background: linear-gradient(135deg,#e9f0ff,#f8fafc);
+  overflow: hidden;
+}
+
+.species-hero img{
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+  filter: saturate(1.05);
+  transform: scale(1);
+  transition: transform .6s ease;
+}
+.species-hero:hover img{ transform: scale(1.015); }
+
+.species-hero-overlay{ position:absolute; inset:0;
+  background:linear-gradient(180deg,rgba(0,0,0,.15),rgba(0,0,0,.35)); }
+
+.species-hero-title{
+  position:absolute; left:1rem; bottom:.75rem; right:1rem;
+  color:#fff; text-shadow:0 1px 2px rgba(0,0,0,.35);
+}
+
+.scientific-copy{
+  display:inline-flex; align-items:center; gap:.5rem;
+  padding:.25rem .6rem; border-radius:999px;
+  background:rgba(255,255,255,.15); font-size:.85rem;
+}
+.scientific-copy button{ background:transparent; border:0; color:#fff; cursor:pointer; }
+
+.species-stats{ display:flex; flex-wrap:wrap; gap:.5rem; margin:.75rem 0 0 0; }
+.species-chip{
+  padding:.35rem .6rem; border-radius:999px; background:#f3f4f6;
+  color:#374151; font-size:.8rem; border:1px solid #e5e7eb;
+}
+
+.img-cover img{ object-fit: cover; object-position: center; }
+.img-contain{ background:#0b0b0b10; }
+.img-contain img{ object-fit: contain; object-position: center; }
+
+.species-hero-controls{
+  position: absolute; top: .75rem; right: .75rem; z-index: 2;
+  display: flex; gap: .4rem;
+}
+
+.p-tabview .p-tabview-nav li.p-highlight .p-tabview-nav-link{
+  background:rgba(59,130,246,.08);
+  color:var(--spx-primary);
+  border-color:rgba(59,130,246,.25);
+}
+
+.species-description{ line-height:1.7; color:var(--spx-text); white-space:pre-wrap; }
+
+.sp-table table, .sp-table .p-datatable-table{ border-radius:10px; overflow:hidden; }
+.sp-table table th, .sp-table table td{ border:1px solid var(--spx-border); }
+.sp-table thead tr{ background:#f8fafc; }
+
+.sp-actions-sticky{
+  position:sticky; bottom:0;
+  background:linear-gradient(180deg,transparent,#fff 40%);
+  padding-top:.5rem;
+}
+
+@media(min-width:960px){
+  .species-panel{ grid-template-columns:5fr 7fr; gap:1.25rem; }
+}
